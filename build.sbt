@@ -6,7 +6,7 @@ val scala_3   = "3.3.9"
 
 val V = new {
   val cats           = "2.13.0"
-  val catsEffect     = "3.7.1"
+  val catsEffect     = "3.7.2"
   val fs2            = "3.14.0"
   val jline          = "3.30.17"
   val log4cats       = "2.8.0"
